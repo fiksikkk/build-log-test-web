@@ -1,0 +1,15 @@
+:root {
+  --color-text-primary: #1f2933;
+  --color-text-secondary: #52606d;
+  --color-surface: rgba(255, 255, 255, 0.92);
+  --color-surface-strong: #ffffff;
+  --color-border: rgba(31, 41, 51, 0.12);
+  --color-accent: #386641;
+  --color-accent-strong: #2d5334;
+  --color-danger: #b42318;
+  --color-shadow: rgba(31, 41, 51, 0.08);
+  --font-family-base: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+}

@@ -1,0 +1,39 @@
+.control {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+  color: var(--color-text-primary);
+}
+
+.control:focus {
+  outline: 2px solid rgba(56, 102, 65, 0.2);
+  outline-offset: 1px;
+}
+
+.control::placeholder {
+  color: var(--color-text-secondary);
+}
+
+.dateField {
+  position: relative;
+}
+
+.dateControlEmpty {
+  color: transparent;
+}
+
+.dateControlEmpty::-webkit-datetime-edit {
+  color: transparent;
+}
+
+.datePlaceholder {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}

@@ -1,0 +1,13 @@
+.root {
+  display: grid;
+  gap: 8px;
+}
+
+.label {
+  font-weight: 600;
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 0.875rem;
+}

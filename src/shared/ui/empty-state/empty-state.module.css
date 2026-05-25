@@ -1,0 +1,16 @@
+.root {
+  padding: 40px 24px;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.7);
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 10px;
+}
+
+.description {
+  margin: 0 0 18px;
+  color: var(--color-text-secondary);
+}
